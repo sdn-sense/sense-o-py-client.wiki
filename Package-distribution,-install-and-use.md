@@ -15,3 +15,22 @@ python3 -m pip install --upgrade build
 python3 -m build
 python3 -m twine upload --repository testpypi dist/*
 ```
+
+5. Add `/etc/sense-o-auth.yaml`
+
+6. Example use of the package to provision and deprovision a SENSE service
+
+```
+>>> import json
+>>> from sense.client.workflow_combined_api import WorkflowCombinedApi
+>>> client = WorkflowCombinedApi()
+>>> client.instance_new()
+'d3767610-ee93-49eb-b17d-3d2edb6a47e1'
+>>> intent_file = open("test/requests/request-1.json")
+>>> intent = json.load(intent_file)
+>>> intent_file.close()
+>>> response = client.instance_create(json.dumps(intent))
+>>> print(response)
+{"service_uuid":"d3767610-ee93-49eb-b17d-3d2edb6a47e1","intent_uuid":"c3ce7a95-e380-422d-9eab-4fb4e1203e66","queries":[]}
+>>> self.client.instance_delete()
+```
