@@ -16,9 +16,11 @@ python3 -m build
 python3 -m twine upload --repository testpypi dist/*
 ```
 
-5. Add `/etc/sense-o-auth.yaml`
+5. pip3 install sense-o-api==1.0
 
-6. Example use of the package to provision and deprovision a SENSE service
+6. Add / configure `/etc/sense-o-auth.yaml`
+
+7. Example use of the package to provision and deprovision a SENSE service
 
 ```
 >>> import json
