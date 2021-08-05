@@ -36,3 +36,5 @@ python3 -m twine upload --repository pypi dist/*
 {"service_uuid":"d3767610-ee93-49eb-b17d-3d2edb6a47e1","intent_uuid":"c3ce7a95-e380-422d-9eab-4fb4e1203e66","queries":[]}
 >>> self.client.instance_delete()
 ```
+
+8. A utility `sense_util.py` has also been available for sense-o-api==1.3 and above.
