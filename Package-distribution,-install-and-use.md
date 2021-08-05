@@ -16,7 +16,7 @@ python3 -m build
 python3 -m twine upload --repository pypi dist/*
 ```
 
-5. pip3 install sense-o-api==1.0
+5. pip3 install sense-o-api
 
 6. Add / configure `/etc/sense-o-auth.yaml`
 
